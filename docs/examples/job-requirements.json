@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "source_url": "https://example.org/jobs/219",
+  "checked_at": "2026-12-08",
+  "requirements": [
+    {
+      "id": "r1",
+      "kind": "skill",
+      "key": "sql",
+      "text": "Use SQL to validate datasets.",
+      "scope": "posting_stated",
+      "level": "required",
+      "locator": "Requirements, item 1"
+    },
+    {
+      "id": "r2",
+      "kind": "experience",
+      "key": "data engineering",
+      "text": "One year of data engineering experience.",
+      "scope": "posting_stated",
+      "level": "required",
+      "locator": "Requirements, item 2",
+      "min_months": 12
+    },
+    {
+      "id": "r3",
+      "kind": "ability",
+      "key": "explain analysis to nontechnical audiences",
+      "text": "Explain findings to nontechnical audiences.",
+      "scope": "posting_stated",
+      "level": "preferred",
+      "locator": "Preferred, item 1"
+    },
+    {
+      "id": "r4",
+      "kind": "skill",
+      "key": "data visualization",
+      "text": "Data visualization appears in the occupation profile.",
+      "scope": "occupation_context",
+      "level": "not_specified",
+      "locator": "Illustrative occupation context"
+    },
+    {
+      "id": "r5",
+      "kind": "knowledge",
+      "key": "data privacy",
+      "text": "Knowledge of data privacy principles.",
+      "scope": "posting_stated",
+      "level": "preferred",
+      "locator": "Preferred, item 2"
+    }
+  ]
+}

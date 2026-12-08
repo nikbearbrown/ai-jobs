@@ -6,6 +6,7 @@ This repo is the optional companion to [Humanitarians Jobs MCP](https://github.c
 
 - [Personal job search guide](docs/personal-job-search.md)
 - [Claude Code / Codex skill](skills/personal-job-search/SKILL.md)
+- [Convert my CV/résumé to JSON and check a job gap](docs/career-evidence.md)
 
 ## Executive summary
 

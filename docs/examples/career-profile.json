@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "cv1",
+      "basis": "cv",
+      "reference": "fictional-resume.pdf"
+    },
+    {
+      "id": "project1",
+      "basis": "project_artifact",
+      "reference": "fictional-project/README.md"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "skill",
+      "key": "sql",
+      "fact": "Wrote SQL queries to validate the counts in a course dataset.",
+      "review": "confirmed",
+      "role": "Data engineering course project",
+      "evidence": [
+        {
+          "source_id": "project1",
+          "locator": "Validation section"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "experience",
+      "key": "data engineering",
+      "fact": "Built and maintained the course data pipeline for a semester.",
+      "review": "confirmed",
+      "documented_months": 4,
+      "evidence": [
+        {
+          "source_id": "cv1",
+          "locator": "Projects, data pipeline bullet"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "ability",
+      "key": "explain analysis to nontechnical audiences",
+      "fact": "Presented the data validation results to the course review panel.",
+      "review": "pending",
+      "evidence": [
+        {
+          "source_id": "cv1",
+          "locator": "Projects, presentation bullet"
+        }
+      ]
+    }
+  ]
+}
