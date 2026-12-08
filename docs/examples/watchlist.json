@@ -1,0 +1,16 @@
+{
+  "boards": [
+    {
+      "company_id": "example-lab",
+      "company": "Example Lab (fictional)",
+      "provider": "greenhouse",
+      "slug": "example-lab",
+      "evidence_url": "https://example.org/careers",
+      "approved": false
+    }
+  ],
+  "title_contains": [
+    "data engineer",
+    "research engineer"
+  ]
+}

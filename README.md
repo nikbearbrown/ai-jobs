@@ -1,5 +1,12 @@
 # ai-jobs
 
+## Use it for your own job search
+
+This repo is the optional companion to [Humanitarians Jobs MCP](https://github.com/nikbearbrown/humanitarians-jobs-mcp). Start from MCP leads or your own list, approve public employer boards, and collect posting facts into a separate private repository. You can opt into a daily count-only Slack, Discord or email digest.
+
+- [Personal job search guide](docs/personal-job-search.md)
+- [Claude Code / Codex skill](skills/personal-job-search/SKILL.md)
+
 ## Executive summary
 
 **What this is.** A collector that reads companies' public job boards and writes every posting in one shape, so a SEIS (Software Engineering & Information Systems, Northeastern) graduate can search jobs across thousands of employers instead of one careers page at a time. This repo is the first slice: the list of **job titles** a SEIS graduate gets hired into, the list of **companies** that might hire one, which of those companies have a board we can read, and a first collection from the boards that answered.
@@ -58,7 +65,7 @@ python3 -m aijobs.story_mentions /path/to/books/seis
 2. **A board that fails to load never closes its postings.** `gone` only when the board was read and no longer lists the id (tested in `tests/test_aijobs.py`).
 3. **Ad text is hashed, not stored.** It is a copy of the company's ad.
 4. **A 429 is not a 404.** An error is recorded as an error, never as "no such board".
-5. Nothing here posts, sends or publishes.
+5. The shared collector does not post or send. Personal runs only push or send when explicitly configured.
 
 ## Decisions waiting for Professor Bear
 

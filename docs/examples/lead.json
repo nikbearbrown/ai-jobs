@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "synthetic-example",
+  "observed_at": "2026-12-08T16:00:00Z",
+  "company": {
+    "id": "example-lab",
+    "name": "Example Lab (fictional)",
+    "employer_type": "nonprofit",
+    "type_evidence_url": "https://example.org/about",
+    "careers_url": "https://example.org/careers"
+  },
+  "posting": {
+    "title": "Research Engineer",
+    "url": "https://example.org/jobs/219",
+    "status": "unverified",
+    "current_sponsorship_statement": null
+  },
+  "filing_evidence": {
+    "program": "H-1B",
+    "source_url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+    "legal_employer_match": "unknown",
+    "role_match": "unknown",
+    "coverage": "None imported in this synthetic example"
+  },
+  "notes": "Illustrative user-side handoff; no claim about a live employer, job, or visa sponsorship."
+}
