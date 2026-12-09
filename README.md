@@ -1,5 +1,12 @@
 # ai-jobs
 
+
+## What comes from Jobs MCP, and what stays with you
+
+[Humanitarians Jobs MCP](https://github.com/nikbearbrown/humanitarians-jobs-mcp) is an optional, read-only source of vetted, annotated job-search context. It is designed to return the relevant part of the AI Jobs Map, with sources and uncertainty, for the occupations, roles, employers, postings, and education pathways you ask about. Check the server repository for pilot status and coverage.
+
+AI Jobs is the toolkit you run on your machine. Use MCP context or your own leads to check job boards, build a personal posting list, compare requirements with verified résumé evidence, and record your gaps and next steps. Your résumé JSON, saved postings, and gap analysis stay in your workspace by default. Use private sync or alerts only if you opt in. Send search criteria to the MCP, not your local files. Your assistant's provider may have its own data-handling settings.
+
 ## Use it for your own job search
 
 This repo is the optional companion to [Humanitarians Jobs MCP](https://github.com/nikbearbrown/humanitarians-jobs-mcp). Start from MCP leads or your own list, approve public employer boards, and collect posting facts into a separate private repository. You can opt into a daily count-only Slack, Discord or email digest.
