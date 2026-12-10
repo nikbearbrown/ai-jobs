@@ -1,0 +1,7 @@
+# Applications
+
+Track what actually happened after submitting, not jobs you considered or saved. A posting lives under the workspace’s `jobs/README.md`; one application against that posting has its own ID and dated events. An interview, offer, rejection, or withdrawal adds a new event rather than replacing the application date. `no_response_as_of` records silence on a date and is not a rejection. Keep repeated attempts distinct.
+
+Start with [the JSON schema](examples/applications.schema.json) and [the fictional example](examples/applications.example.json). Store real records in `applications/history.json` locally by default; this file is ignored. Only sync real histories after explicitly approving the private repository and its audience. No recruiter contact details, inbox exports, résumé copies, or credentials belong in the history. If you need an optional source pointer, keep it in a separate private evidence store.
+
+Validate JSON with a Draft 2020-12 validator with format checks enabled. The importing tool must also enforce unique application IDs, unique event IDs per application, valid transition order, and derive the current stage from events. A late reply supersedes a “no response” display without erasing the earlier observation. The first `applied` event records the application date. Add a new application ID for a reapplication. Dates use ISO 8601; keep entry order as the tie-breaker when two events share a date.

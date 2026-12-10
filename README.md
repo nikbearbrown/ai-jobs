@@ -12,6 +12,8 @@ AI Jobs is the toolkit you run on your machine. Use MCP context or your own lead
 This repo is the optional companion to [Humanitarians Jobs MCP](https://github.com/nikbearbrown/humanitarians-jobs-mcp). Start from MCP leads or your own list, approve public employer boards, and collect posting facts into a separate private repository. You can opt into a daily count-only Slack, Discord or email digest.
 
 - [Personal job search guide](docs/personal-job-search.md)
+- [Private tracker template and GitHub detail pages](docs/private-tracker-template.md)
+- [Application history event log](docs/application-history.md)
 - [Claude Code / Codex skill](skills/personal-job-search/SKILL.md)
 - [Convert my CV/résumé to JSON and check a job gap](docs/career-evidence.md)
 

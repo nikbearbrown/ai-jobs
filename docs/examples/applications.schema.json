@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private job application history",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "applications"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "application_id",
+          "posting",
+          "events"
+        ],
+        "properties": {
+          "application_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "posting": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "posting_id",
+              "organization",
+              "title"
+            ],
+            "properties": {
+              "posting_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "organization": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "page": {
+                "type": "string",
+                "pattern": "^jobs/[^/]+\\.md$"
+              },
+              "source_url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          },
+          "events": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "event_id",
+                "type",
+                "date"
+              ],
+              "properties": {
+                "event_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "type": {
+                  "enum": [
+                    "applied",
+                    "acknowledged",
+                    "assessment",
+                    "interview_scheduled",
+                    "interview_completed",
+                    "follow_up_sent",
+                    "no_response_as_of",
+                    "offer_received",
+                    "offer_accepted",
+                    "offer_declined",
+                    "rejected",
+                    "withdrawn"
+                  ]
+                },
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "notes": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

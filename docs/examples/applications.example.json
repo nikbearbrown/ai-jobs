@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "applications": [
+    {
+      "application_id": "app-example-001",
+      "posting": {
+        "posting_id": "example-req-421",
+        "organization": "Example Research Lab",
+        "title": "Research Software Engineer",
+        "source_url": "https://example.org/careers/421"
+      },
+      "events": [
+        {
+          "event_id": "evt-001",
+          "type": "applied",
+          "date": "2026-11-04"
+        },
+        {
+          "event_id": "evt-002",
+          "type": "no_response_as_of",
+          "date": "2026-11-18"
+        },
+        {
+          "event_id": "evt-003",
+          "type": "interview_scheduled",
+          "date": "2026-11-20"
+        },
+        {
+          "event_id": "evt-004",
+          "type": "interview_completed",
+          "date": "2026-11-25"
+        },
+        {
+          "event_id": "evt-005",
+          "type": "offer_received",
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}
