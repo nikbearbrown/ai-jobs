@@ -24,6 +24,7 @@ This repo is the optional companion to [Humanitarians Jobs MCP](https://github.c
 - [Application history event log](docs/application-history.md)
 - [Claude Code / Codex skill](skills/personal-job-search/SKILL.md)
 - [Convert my CV/résumé to JSON and check a job gap](docs/career-evidence.md)
+- [Lessons carried over from the Reallocation Engine](docs/lessons-from-the-reallocation-engine.md)
 
 ## Executive summary
 
@@ -84,6 +85,7 @@ python3 -m aijobs.story_mentions /path/to/books/seis
 3. **Ad text is hashed, not stored.** It is a copy of the company's ad.
 4. **A 429 is not a 404.** An error is recorded as an error, never as "no such board".
 5. The shared collector does not post or send. Personal runs only push or send when explicitly configured.
+6. **Data is JSON; Markdown is written from it for people.** Every record a script, test or assistant reads is a `.json` file: postings, profiles, watchlists, leads, career records, gap reports. A Markdown page rewrites that JSON for a human reader and may add explanation, comments and charts, and HTML for people is built from the Markdown. A fact must never live only in a Markdown table. YAML is used only where a tool requires it, such as a GitHub Actions workflow. Lessons behind this rule: [docs/lessons-from-the-reallocation-engine.md](docs/lessons-from-the-reallocation-engine.md).
 
 ## Decisions waiting for Professor Bear
 
