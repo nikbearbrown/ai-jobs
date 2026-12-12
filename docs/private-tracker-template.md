@@ -1,5 +1,7 @@
 # Private job tracker template
 
+See [Xiong’s public worked tracker](https://github.com/nikbearbrown/xiong-diljit-bear-brown) for the canonical example. Real seekers should keep their own trackers private.
+
 Use a private repository per person. The root README begins with [Getting Started](getting-started.md) and then points to the indexes below. Each index links to **Markdown detail pages in that repository** for reviewed targets, shortlisted postings, and researched programs. Link to official sources from each detail page. Keep high-volume raw feeds and old snapshots in their existing locations; index them separately rather than publishing thousands of empty cards.
 
 | Path | Detail page must explain |

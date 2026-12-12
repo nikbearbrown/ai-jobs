@@ -2,7 +2,7 @@
   "schema_version": 1,
   "example": "Fictional teaching subset from Xiong Diljit Bear Brown",
   "sources": [
-    {"id": "cv", "basis": "cv", "reference": "https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/resume/README.md"},
+    {"id": "cv", "basis": "cv", "reference": "https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/cv/README.md#technical-toolkit"},
     {"id": "trace", "basis": "project_artifact", "reference": "https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/portfolio/tracelens.md"},
     {"id": "workload", "basis": "project_artifact", "reference": "https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/portfolio/who-benefits.md"}
   ],

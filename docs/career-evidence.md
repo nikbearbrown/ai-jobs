@@ -1,5 +1,7 @@
 # Career evidence and job gap analysis
 
+Start with [Xiong’s runnable résumé and gap-analysis example](examples/xiong/README.md). The smaller fixtures below are for testing the file format.
+
 Use [cv-to-json](../skills/cv-to-json/SKILL.md) in your own Claude Code or Codex workspace. The assistant reads your selected résumé or CV and drafts JSON; you confirm the claims. The Python helper validates and compares the resulting JSON. It doesn't parse PDF/DOCX itself, call a model, access the network, or decide whether you are qualified.
 
 Your **private career record** is the source of truth for derived résumés. Preserve career history once, with evidence and exact wording where it matters. A tailored résumé is a view of those facts, not a new source of facts. Refresh the master by attaching evidence or correcting a fact with your review. Only share a derived résumé you approve.

@@ -5,6 +5,8 @@ description: Get started with a reviewed résumé JSON, conversational job-searc
 
 # Personal job search
 
+For a worked example, use [Xiong’s tutorial](../../docs/examples/xiong/README.md) instead of reusing anyone’s private tracker.
+
 ## Getting started (default for a new seeker)
 
 Follow [Getting Started](../../docs/getting-started.md). Check the authorized workspace for the two records first, and resume at the first incomplete step. Do not ask someone who already has both records to start over.

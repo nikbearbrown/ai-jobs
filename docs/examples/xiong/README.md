@@ -1,6 +1,6 @@
 # Getting started: Xiong Diljit Bear Brown
 
-[Open the canonical Xiong tracker](https://github.com/nikbearbrown/xiong-diljit-bear-brown). Xiong’s résumé, portfolio and choices are fictional. The linked employer and posting are real. This is a teaching subset of the canonical tracker, not a second candidate or a different search.
+[Open the canonical Xiong tracker](https://github.com/nikbearbrown/xiong-diljit-bear-brown). See his [canonical CV](https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/cv/resume.json), [full profile](https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/profile/profile.json), and [full gap analysis](https://github.com/nikbearbrown/xiong-diljit-bear-brown/tree/main/gap-analysis). Xiong’s résumé, portfolio and choices are fictional. The linked employer and posting are real. This is a teaching subset of the canonical tracker, not a second candidate or a different search.
 
 ## 1. Upload the résumé and review what the assistant extracted
 

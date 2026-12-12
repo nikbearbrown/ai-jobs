@@ -1,5 +1,7 @@
 # Personal job search: optional Jobs MCP companion
 
+See [Xiong’s real-employer demonstration](https://github.com/nikbearbrown/xiong-diljit-bear-brown) for the canonical public example. The applicant and portfolio are fictional.
+
 The [Jobs MCP](https://github.com/nikbearbrown/humanitarians-jobs-mcp) is designed to help discover jobs and employers. This toolkit is for the searches people want to keep running themselves. The MCP is not required, and neither the collector nor the digest calls an AI model. Use Claude Code, Codex, or a similar assistant to help set it up, check evidence, and refine the watchlist.
 
 Start with [Getting Started](getting-started.md): review your résumé JSON, create your search profile, and work through a first target gap. Use this guide once you want to collect exact postings.
