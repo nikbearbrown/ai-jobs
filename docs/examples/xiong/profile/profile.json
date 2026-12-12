@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "target_occupations": ["Software Developers"],
+  "target_roles": ["AI Evaluations Engineer", "Human–AI Interface Engineer"],
+  "target_organizations": ["Anthropic", "Ai2"],
+  "preferred_locations": ["Boston, MA", "Other U.S. locations: explore"],
+  "work_modes": ["hybrid", "remote"],
+  "employment_types": [],
+  "earliest_start_date": null,
+  "deal_breakers": [],
+  "search_notes": "Fictional conversation: AI Evaluations Engineer is primary; Human–AI Interface Engineer is adjacent. Boston first. Other locations are possible, not assumed."
+}

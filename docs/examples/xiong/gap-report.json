@@ -1,0 +1,38 @@
+{
+  "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+  "checked_at": "2026-12-12",
+  "results": [
+    {
+      "id": "r-prod",
+      "requirement": "Design, run and analyze model evaluations at scale, with production post-training as the job’s setting.",
+      "level": "not_specified",
+      "scope": "posting_stated",
+      "locator": "Responsibilities and You may be a good fit",
+      "status": "not_documented",
+      "claim_ids": []
+    },
+    {
+      "id": "r-python",
+      "requirement": "Strong Python skills.",
+      "level": "not_specified",
+      "scope": "posting_stated",
+      "locator": "You may be a good fit",
+      "status": "documented_match",
+      "claim_ids": [
+        "c-python"
+      ]
+    },
+    {
+      "id": "r-stats",
+      "requirement": "Background in statistics and experimental design.",
+      "level": "preferred",
+      "scope": "posting_stated",
+      "locator": "Strong candidates may also have",
+      "status": "unreviewed_evidence",
+      "claim_ids": [
+        "c-stats"
+      ]
+    }
+  ],
+  "note": "Exact reviewed mappings only. Not documented does not mean absent. No hiring or eligibility prediction."
+}

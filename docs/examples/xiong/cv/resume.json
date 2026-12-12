@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "example": "Fictional teaching subset from Xiong Diljit Bear Brown",
+  "sources": [
+    {"id": "cv", "basis": "cv", "reference": "https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/resume/README.md"},
+    {"id": "trace", "basis": "project_artifact", "reference": "https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/portfolio/tracelens.md"},
+    {"id": "workload", "basis": "project_artifact", "reference": "https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/portfolio/who-benefits.md"}
+  ],
+  "claims": [
+    {"id": "c-python", "kind": "skill", "key": "python", "fact": "Lists Python in the fictional résumé’s technical toolkit.", "review": "confirmed", "evidence": [{"source_id": "cv", "locator": "Technical toolkit"}]},
+    {"id": "c-trace", "kind": "skill", "key": "trace review", "fact": "Built a prototype for tracing an AI answer to its sources and recording a review decision.", "review": "confirmed", "evidence": [{"source_id": "trace", "locator": "TraceLens project"}]},
+    {"id": "c-stats", "kind": "knowledge", "key": "statistics and experimental design", "fact": "Compared error rates and review workload on a fictional workflow with denominators visible. Breadth of experimental design evidence needs review.", "review": "pending", "evidence": [{"source_id": "workload", "locator": "Who Benefits? project"}]}
+  ]
+}

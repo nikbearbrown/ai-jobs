@@ -7,7 +7,7 @@
 2. **Create your [search profile](docs/examples/search-profile.json)** at `profile/profile.json`. Talk to Claude Code or Codex to add the occupations, roles, and organizations you actually want to pursue.
 3. **Start [gap analysis](docs/getting-started.md)** once the résumé is reviewed and you’ve selected a target. See what your evidence supports and what to learn or demonstrate next.
 
-Follow the [Getting Started guide](docs/getting-started.md). Collection and alerts are optional and come later.
+Follow the [Getting Started guide](docs/getting-started.md) or [run Xiong’s worked example](docs/examples/xiong/README.md). Collection and alerts are optional and come later.
 
 ## What comes from Jobs MCP, and what stays with you
 
