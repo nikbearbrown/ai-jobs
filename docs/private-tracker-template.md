@@ -1,14 +1,21 @@
 # Private job tracker template
 
-Use a private repository per person. The root README points to the indexes below. Each index links to **Markdown detail pages in that repository** for reviewed targets, shortlisted postings, and researched programs. Link to official sources from each detail page. Keep high-volume raw feeds and old snapshots in their existing locations; index them separately rather than publishing thousands of empty cards.
+Use a private repository per person. The root README begins with [Getting Started](getting-started.md) and then points to the indexes below. Each index links to **Markdown detail pages in that repository** for reviewed targets, shortlisted postings, and researched programs. Link to official sources from each detail page. Keep high-volume raw feeds and old snapshots in their existing locations; index them separately rather than publishing thousands of empty cards.
 
 | Path | Detail page must explain |
 | --- | --- |
-| `organizations/<slug>.md` | What the organization does, type, work areas, locations, why it fits, official careers route, and any separate hiring unit, legal employer or historical filing evidence. |
-| `roles/<slug>.md` | What the role does, occupation and mapping confidence, title aliases, tasks and separately evidenced skills, knowledge, abilities, experience and credentials. Link to supporting jobs. |
+| `cv/resume.json` | Factual résumé and evidence, reviewed by the seeker, using the career evidence format. |
+| `profile/profile.json` | Seeker-chosen target occupations, roles, organizations, and search preferences. |
+| `gap-analysis/` | Private, source-grounded gap reports and next steps. |
+| `organizations/companies/<slug>.md` | Company profile with activities, location evidence, and official careers route. |
+| `organizations/nonprofits/<slug>.md`, `organizations/labs/<slug>.md`, `organizations/universities/<slug>.md`, `organizations/government/<slug>.md`, `organizations/other/<slug>.md` | The same organization fields. Use the organization’s evidenced identity; only put it in one canonical folder. Use `other` with type unknown rather than guessing. Link a lab to its parent or legal employer when known. |
+| `occupations/<occupation-slug>/README.md` | Broad occupation, definition, verified SOC or other taxonomy code where available, and an index of narrower roles. |
+| `occupations/<occupation-slug>/roles/<role-slug>.md` | Role definition, aliases, tasks, evidence for skill/knowledge/ability/experience/credential needs, and links to related organizations or jobs. Record mapping confidence; use `occupations/unmapped/roles/` when there is no defensible parent yet. Link plausible secondary occupations rather than duplicating the page. |
 | `jobs/<posting-id>.md` | Exact title and hiring organization, source publisher, source ID/URL, observation date and status, location and arrangement, source-stated requirements vs inferred fit, uncertainty and next action. Link back to the organization and role. |
 | `phd/<program-slug>.md` (if in scope) | Degree, research fit, faculty or lab, cycle, funding and deadlines as verified, and questions that remain open. Keep paid predoctoral jobs and postdocs distinct from degree admissions. |
 | `applications/README.md` (private) | Application workflow and links to the application event-log contract. Keep actual histories local unless the seeker explicitly approves private sync and the audience. |
+
+Use `organizations/README.md` and `occupations/README.md` as navigation. When a page moves, update internal links and leave a short forwarding page at an old bookmarked URL.
 
 ## Collection and update rules
 

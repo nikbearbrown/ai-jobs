@@ -1,9 +1,17 @@
 # ai-jobs
 
 
+## Getting started
+
+1. **Create and check your [résumé JSON](docs/career-evidence.md)** at `cv/resume.json`. Supply a résumé or describe your history, then verify what the assistant extracted.
+2. **Create your [search profile](docs/examples/search-profile.json)** at `profile/profile.json`. Talk to Claude Code or Codex to add the occupations, roles, and organizations you actually want to pursue.
+3. **Start [gap analysis](docs/getting-started.md)** once the résumé is reviewed and you’ve selected a target. See what your evidence supports and what to learn or demonstrate next.
+
+Follow the [Getting Started guide](docs/getting-started.md). Collection and alerts are optional and come later.
+
 ## What comes from Jobs MCP, and what stays with you
 
-[Humanitarians Jobs MCP](https://github.com/nikbearbrown/humanitarians-jobs-mcp) is an optional, read-only source of vetted, annotated job-search context. It is designed to return the relevant part of the AI Jobs Map, with sources and uncertainty, for the occupations, roles, employers, postings, and education pathways you ask about. Check the server repository for pilot status and coverage.
+[Humanitarians Jobs MCP](https://github.com/nikbearbrown/humanitarians-jobs-mcp) is an optional, read-only source of vetted, annotated job-search context. It is designed to return the relevant part of the AI Jobs Map, with sources and uncertainty, for the organizations, occupations, roles, and education pathways you ask about. Check the server repository for pilot status and coverage.
 
 AI Jobs is the toolkit you run on your machine. Use MCP context or your own leads to check job boards, build a personal posting list, compare requirements with verified résumé evidence, and record your gaps and next steps. Your résumé JSON, saved postings, and gap analysis stay in your workspace by default. Use private sync or alerts only if you opt in. Send search criteria to the MCP, not your local files. Your assistant's provider may have its own data-handling settings.
 
