@@ -7,7 +7,7 @@
 2. **Create your [search profile](docs/examples/search-profile.json)** at `profile/profile.json`. Talk to Claude Code or Codex to add the occupations, roles, and organizations you actually want to pursue.
 3. **Start [gap analysis](docs/getting-started.md)** once the résumé is reviewed and you’ve selected a target. See what your evidence supports and what to learn or demonstrate next.
 
-Follow the [Getting Started guide](docs/getting-started.md) or [run Xiong’s worked example](docs/examples/xiong/README.md). Collection and alerts are optional and come later.
+Follow the [Getting Started guide](docs/getting-started.md) or [run Xiong’s worked example](docs/examples/xiong/README.md). Collection and alerts are optional and come later. Before contacting anyone or attending an interview, use [Correspondence](skills/correspondence/SKILL.md) to check names, pronunciation, and prior contact.
 
 ## What comes from Jobs MCP, and what stays with you
 
@@ -23,6 +23,7 @@ This repo is the optional companion to [Humanitarians Jobs MCP](https://github.c
 - [Private tracker template and GitHub detail pages](docs/private-tracker-template.md)
 - [Application history event log](docs/application-history.md)
 - [Claude Code / Codex skill](skills/personal-job-search/SKILL.md)
+- [Correspondence skill](skills/correspondence/SKILL.md): verify names, pronunciation, and relationship context ([standalone download](https://github.com/nikbearbrown/correspondence))
 - [Convert my CV/résumé to JSON and check a job gap](docs/career-evidence.md)
 - [Lessons carried over from the Reallocation Engine](docs/lessons-from-the-reallocation-engine.md)
 

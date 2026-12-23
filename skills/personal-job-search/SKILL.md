@@ -1,6 +1,6 @@
 ---
 name: personal-job-search
-description: Get started with a reviewed résumé JSON, conversational job-search profile, and private gap analysis; then discover organizations and roles, collect approved public job postings, and optionally preview a daily digest. Files every upload and result in a private repo whose folders mirror the Jobs MCP: organizations (companies, nonprofits, research labs, universities), occupations with their roles, degrees such as PhD programs, and jobs.
+description: "Get started with a reviewed r\u00e9sum\u00e9 JSON, conversational job-search profile, and private gap analysis; then discover organizations and roles, collect approved public job postings, and optionally preview a daily digest. Files every upload and result in a private repo whose folders mirror the Jobs MCP: organizations (companies, nonprofits, research labs, universities), occupations with their roles, degrees such as PhD programs, and jobs."
 ---
 
 # Personal job search
@@ -33,6 +33,10 @@ Follow [Getting Started](../../docs/getting-started.md). Check the authorized wo
 1. With a supplied résumé, draft `cv/resume.json` using [cv-to-json](../cv-to-json/SKILL.md). If no résumé is supplied, offer to take work and education history conversationally. Save factual history only. Show pending claims and uncertainties for the seeker's review, and only confirm claims the seeker actually approves. A successful syntax check is not factual confirmation.
 2. Create `profile/profile.json` from the [blank template](../../docs/examples/search-profile.json) or safely update the existing profile. Let the seeker add, remove, or reprioritize occupations, roles, and target organizations by talking. Accept only their stated choices; separate suggestions, organization kinds, and search constraints. Preserve existing keys and choices. Do not infer geography, visa status, seniority preferences, or target commitments from the CV.
 3. When the seeker has reviewed the résumé and chosen a target, start a local `gap-analysis/` report. Use the [career evidence workflow](../../docs/career-evidence.md); prefer a checked posting when available or clearly label a sourced role baseline as exploratory. Separate documented match, unreviewed or transferable evidence, and **not documented**. Prioritize required gaps before preferences and give a concrete action and evidence to produce. Keep the résumé, profile and report local unless the seeker opts into verified private sync.
+
+## Correspondence and interview preparation
+
+Before drafting messages or preparing for an interview, use [Correspondence](../correspondence/SKILL.md). Confirm the exact preferred name and spelling, offer pronunciation with an uncertainty label, recover relevant prior contact, and distinguish commitments from proposals. Provide a private briefing and a clean separate draft. Never put the briefing in shared trackers or employer-facing messages; never contact anyone without authorization.
 
 ## After onboarding: discover and collect
 
