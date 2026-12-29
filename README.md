@@ -1,5 +1,91 @@
 # ai-jobs
 
+## Current collection statistics
+
+<!-- collection-stats:start -->
+**Latest completed collection: 2026-12-29 (UTC).**
+Historical summary coverage begins 2026-10-24; dates may have gaps.
+
+| Measure | Count |
+|---|---:|
+| Posting identities tracked over time | 230,130 |
+| Open in cumulative state | 83,602 |
+| Previously seen, now marked gone | 146,528 |
+| New identities this run | 658 |
+| Marked gone this run | 867 |
+| Employer boards requested | 699 |
+| Boards read successfully | 698 |
+| Boards that failed | 1 |
+| Company catalog entries | 2,574 |
+| Job-title catalog entries | 1,609 |
+| Title families | 27 |
+| Dated collection summaries | 66 |
+
+### Open postings by source
+
+| Category | Count |
+|---|---:|
+| greenhouse | 36,182 |
+| smartrecruiters | 33,345 |
+| ashby | 10,230 |
+| lever | 3,678 |
+| recruitee | 132 |
+| workable | 35 |
+
+### Open postings by title family
+
+| Category | Count |
+|---|---:|
+| (no SEIS title family) | 60,174 |
+| software-engineering | 7,116 |
+| product-management | 2,855 |
+| solutions-customer | 2,281 |
+| cloud-devops-sre | 2,007 |
+| early-career | 1,155 |
+| security | 953 |
+| ai-engineering | 901 |
+| design-ux | 737 |
+| evals-quality | 690 |
+| analytics | 636 |
+| research | 576 |
+| robotics-cps | 490 |
+| leadership | 485 |
+| data-science | 481 |
+| data-engineering | 441 |
+| ml-engineering | 422 |
+| it-enterprise | 356 |
+| marketing-brand | 325 |
+| devrel-education | 194 |
+| gamedev-graphics | 89 |
+| hpc-ai-infra | 79 |
+| ai-governance-risk | 52 |
+| fintech-quant | 48 |
+| healthcare-ai | 29 |
+| search-nlp | 11 |
+| ai-training-data | 10 |
+| public-sector-research | 9 |
+
+### Open postings by title-based seniority
+
+| Category | Count |
+|---|---:|
+| (not stated in title) | 52,456 |
+| senior | 15,180 |
+| staff | 4,709 |
+| exec | 3,811 |
+| director | 3,388 |
+| entry | 1,552 |
+| intern | 1,109 |
+| mid | 793 |
+| manager | 604 |
+
+[Machine-readable current statistics](data/jobs/latest-stats.json) · [Daily summary](data/jobs/2026-12-29/summary.json) · [Board health](data/jobs/2026-12-29/boards.json) · [SEIS-fit report](data/jobs/2026-12-29/seis-fit.md).
+
+Counts refer to provider-specific posting identities, not deduplicated vacancies or the entire job market. An unavailable board does not close its jobs; cumulative open state can therefore exceed the freshly observed subset used by SEIS-fit. Title/seniority classifications are heuristic, not verified eligibility.
+
+The server pushes aggregate results daily. The cumulative posting-level state stays local; dated posting files are retained for about seven days. Full employer ad text is not stored.
+<!-- collection-stats:end -->
+
 
 ## Getting started
 
@@ -40,8 +126,8 @@ This repo is the optional companion to [Humanitarians Jobs MCP](https://github.c
 * A company's mention in the 112 SEIS student stories is a pointer, not a hire count: Amazon (21), LinkedIn (20), Google (9), Microsoft (8), Nokia (7), OpenAI (6), Snowflake (6), MongoDB (6) ([seis-story-mentions.json](data/companies/seis-story-mentions.json)).
 
 **What is NOT done or NOT true yet.**
-* **It now runs on the Hetzner box, but has done so for one test run only.** Deployed 2026-10-24 under an unprivileged `jobs` user with a daily timer (04:30 UTC) and a weekly probe (Wednesdays 03:00 UTC). The first run read all 715 boards in 1 min 56 s, 19 s of CPU, 642 MB peak, and got the same 84,282 postings as my Mac run. The first *scheduled* run (2026-10-25) and the first real push of summaries from the box have not happened yet; the push permission was tested with a throwaway branch. Details and how to stop it: [docs/collector-plan.md](docs/collector-plan.md).
-* **Workable was not read.** My first probe hit it too hard and it answered HTTP 429 with a `Retry-After` of about 23 hours. The code now honours that and throttles; Workable-hosted companies (Hugging Face and the like) are missing from the counts until it is re-run after the block lifts. Not worked around.
+* **Daily collection is operational.** The Hetzner daily timer runs at 04:30 UTC and the weekly board probe runs on Wednesdays. See the current statistics above and [collector plan](docs/collector-plan.md).
+* **Source coverage is incomplete.** Workable is now represented in the current provider counts when its public boards respond; throttling and Retry-After remain mandatory. Coverage differs across dates.
 * **The big regulated employers are mostly absent** (banks, hospitals, consultancies, government): they sit on systems with no adapter yet. Workday is the first one to build. LinkedIn, Indeed and Glassdoor are deliberately not used (their terms forbid scraping).
 * **The company list is from memory.** Some names may be defunct, acquired or renamed (not checked); they would show as "no board". Existence of a name is not evidence of hiring.
 * **Seniority and title family are read from the title alone**, by crude rules (`seniority-v1`, `title-ngram-v1`). Most postings carry no level word, so "entry-level" undercounts what a new graduate could apply for. Visa sponsorship, degree requirements and years of experience need the ad text, which is not read yet.
@@ -61,7 +147,7 @@ This repo is the optional companion to [Humanitarians Jobs MCP](https://github.c
 | `data/companies/src/*.txt` -> `companies.csv` | the company list by segment; `Name=slug1,slug2` adds slug guesses |
 | `data/probes/probe-DATE.jsonl` | which ATS each company is on, with how the board was confirmed |
 | `data/companies/boards.csv`, `ats-coverage.md` | confirmed boards and the coverage report |
-| `data/jobs/DATE/` | `summary.json`, `boards.json`, `seis-fit.md`, `entry-level.csv` (tracked); `jobs.jsonl` and `current.jsonl` (all postings, gitignored) |
+| `data/jobs/DATE/` | `summary.json`, `boards.json`, `seis-fit.md` (tracked); posting-level files are local, apart from the approved first-run entry-level CSV |
 | `research/` | possible papers, one folder each with a `paper-draft.md`; see `research/README.md` |
 | `aijobs/` | the code: Python standard library only, no keys |
 
@@ -92,4 +178,4 @@ python3 -m aijobs.story_mentions /path/to/books/seis
 
 1. The repository is **public** (it was created private on 2026-10-24). It has **no licence file**, so reuse terms are undefined: choose a licence. `data/jobs/2026-10-24/entry-level.csv` (a list of 1,891 individual postings, committed from the first Mac run) stays in the public tree: decided 2026-11-11. A posting's company, title, location and link are facts and can be published; only the ad's own text is the employer's, and it is hashed, not stored.
 2. Which adapter next: Workday (most banks, hospitals, consultancies), or USAJOBS (federal, has a documented free API)?
-3. How the postings reach seis.jobs, since only counts and summaries leave the box today.
+3. How to publish a broader rights-checked posting-level export; the shared collector currently pushes aggregate results only.

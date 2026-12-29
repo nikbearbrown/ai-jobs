@@ -50,7 +50,8 @@ python3 -m aijobs.seisfit "$DATE"
 OUT="data/jobs/$DATE"
 if [ "${AIJOBS_NO_PUBLISH:-0}" = "1" ]; then echo "AIJOBS_NO_PUBLISH=1: not committing"; else
   STEP=publish
-  git add -- "$OUT/summary.json" "$OUT/boards.json" "$OUT/seis-fit.md"
+  python3 -m aijobs.readme_stats "$DATE"
+  git add -- "$OUT/summary.json" "$OUT/boards.json" "$OUT/seis-fit.md" README.md data/jobs/latest-stats.json
   # the extended probe, only on a day it was made (which companies have which board; no postings)
   [ -e "data/probes/probe-$DATE-new.done" ] && git add -- "data/probes/probe-$DATE-new.jsonl" "data/probes/probe-$DATE-new.done"
   if git diff --cached --quiet; then echo "nothing new to commit"; else
