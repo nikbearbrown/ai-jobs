@@ -3,64 +3,64 @@
 ## Current collection statistics
 
 <!-- collection-stats:start -->
-**Latest completed collection: 2026-12-29 (UTC).**
+**Latest completed collection: 2026-12-30 (UTC).**
 Historical summary coverage begins 2026-10-24; dates may have gaps.
 
 | Measure | Count |
 |---|---:|
-| Posting identities tracked over time | 230,130 |
-| Open in cumulative state | 83,602 |
-| Previously seen, now marked gone | 146,528 |
-| New identities this run | 658 |
-| Marked gone this run | 867 |
-| Employer boards requested | 699 |
+| Posting identities tracked over time | 232,502 |
+| Open in cumulative state | 83,489 |
+| Previously seen, now marked gone | 149,013 |
+| New identities this run | 2,372 |
+| Marked gone this run | 2,541 |
+| Employer boards requested | 698 |
 | Boards read successfully | 698 |
-| Boards that failed | 1 |
+| Boards that failed | 0 |
 | Company catalog entries | 2,574 |
 | Job-title catalog entries | 1,609 |
 | Title families | 27 |
-| Dated collection summaries | 66 |
+| Dated collection summaries | 67 |
 
 ### Open postings by source
 
 | Category | Count |
 |---|---:|
-| greenhouse | 36,182 |
-| smartrecruiters | 33,345 |
-| ashby | 10,230 |
-| lever | 3,678 |
-| recruitee | 132 |
+| greenhouse | 36,123 |
+| smartrecruiters | 33,302 |
+| ashby | 10,223 |
+| lever | 3,673 |
+| recruitee | 133 |
 | workable | 35 |
 
 ### Open postings by title family
 
 | Category | Count |
 |---|---:|
-| (no SEIS title family) | 60,174 |
-| software-engineering | 7,116 |
-| product-management | 2,855 |
-| solutions-customer | 2,281 |
-| cloud-devops-sre | 2,007 |
-| early-career | 1,155 |
-| security | 953 |
+| (no SEIS title family) | 60,096 |
+| software-engineering | 7,086 |
+| product-management | 2,863 |
+| solutions-customer | 2,288 |
+| cloud-devops-sre | 1,998 |
+| early-career | 1,149 |
+| security | 954 |
 | ai-engineering | 901 |
-| design-ux | 737 |
-| evals-quality | 690 |
-| analytics | 636 |
-| research | 576 |
+| design-ux | 738 |
+| evals-quality | 696 |
+| analytics | 635 |
+| research | 573 |
 | robotics-cps | 490 |
-| leadership | 485 |
-| data-science | 481 |
-| data-engineering | 441 |
-| ml-engineering | 422 |
-| it-enterprise | 356 |
-| marketing-brand | 325 |
-| devrel-education | 194 |
+| leadership | 484 |
+| data-science | 482 |
+| data-engineering | 440 |
+| ml-engineering | 417 |
+| it-enterprise | 354 |
+| marketing-brand | 324 |
+| devrel-education | 195 |
 | gamedev-graphics | 89 |
 | hpc-ai-infra | 79 |
 | ai-governance-risk | 52 |
 | fintech-quant | 48 |
-| healthcare-ai | 29 |
+| healthcare-ai | 28 |
 | search-nlp | 11 |
 | ai-training-data | 10 |
 | public-sector-research | 9 |
@@ -69,17 +69,17 @@ Historical summary coverage begins 2026-10-24; dates may have gaps.
 
 | Category | Count |
 |---|---:|
-| (not stated in title) | 52,456 |
-| senior | 15,180 |
-| staff | 4,709 |
-| exec | 3,811 |
-| director | 3,388 |
-| entry | 1,552 |
+| (not stated in title) | 52,401 |
+| senior | 15,146 |
+| staff | 4,700 |
+| exec | 3,812 |
+| director | 3,380 |
+| entry | 1,544 |
 | intern | 1,109 |
 | mid | 793 |
 | manager | 604 |
 
-[Machine-readable current statistics](data/jobs/latest-stats.json) · [Daily summary](data/jobs/2026-12-29/summary.json) · [Board health](data/jobs/2026-12-29/boards.json) · [SEIS-fit report](data/jobs/2026-12-29/seis-fit.md).
+[Machine-readable current statistics](data/jobs/latest-stats.json) · [Daily summary](data/jobs/2026-12-30/summary.json) · [Board health](data/jobs/2026-12-30/boards.json) · [SEIS-fit report](data/jobs/2026-12-30/seis-fit.md).
 
 Counts refer to provider-specific posting identities, not deduplicated vacancies or the entire job market. An unavailable board does not close its jobs; cumulative open state can therefore exceed the freshly observed subset used by SEIS-fit. Title/seniority classifications are heuristic, not verified eligibility.
 
